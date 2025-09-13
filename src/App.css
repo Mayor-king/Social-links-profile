@@ -1,0 +1,70 @@
+@font-face {
+  font-family: 'Inter';
+  src: url(./assets/fonts/static/Inter-Regular.ttf) format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url(./assets/fonts/static/Inter-Bold.ttf) format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url(./assets/fonts/static/Inter-SemiBold.ttf) format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.profile-card {
+  background-color: hsl(0, 0%, 12%);
+  width: 350px;
+  border-radius: 14px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.avatar {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+}
+
+.location {
+  color: hsl(75, 94%, 57%);
+  font-weight: bold;
+}
+
+.links a {
+  display: block;
+  justify-content: center;
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 0%, 20%);
+  padding: 0.7em;
+  margin: 8px 0;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background .3s;
+
+}
+
+.links a:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: black;
+}
